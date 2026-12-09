@@ -9,9 +9,14 @@ Unreleased section should follow [Release Toolkit](https://github.com/newrelic/r
 
 ## Unreleased
 
-### security
+## v1.27.1 - 2026-12-09
+
+### 🛡️ Security notices
 - Bumped Go to v1.27.4 to fix stdlib CVE-2026-97054
 - Updated golang version in `go.mod` and the integration tests Dockerfile builder image
+
+### ⛓️ Dependencies
+- Updated github.com/go-sql-driver/mysql to v1.11.0 - [Changelog 🔗](https://github.com/go-sql-driver/mysql/releases/tag/v1.11.0)
 
 ## v1.27.0 - 2026-11-20
 
